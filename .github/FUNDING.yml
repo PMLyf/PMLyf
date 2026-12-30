@@ -1,0 +1,6 @@
+# GitHub Sponsor button links for PMLyf.
+# Once your standalone PMLyf funding hub site is live, add its HTTPS URL to `custom`.
+
+buy_me_a_coffee: pmlyf
+custom:
+  - https://throne.com/pmlyf
